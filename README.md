@@ -2,8 +2,6 @@
 
 Give a user access to an Active Directory group **for a limited time**. The membership removes itself when the time is up, so you get Just-in-Time access without a cleanup job. Requests run through the au2mator Self-Service Portal, so help desk staff and managers can ask for temporary access without admin rights.
 
-![Demo](/DEMO/AD_TempGroupMembership.gif)
-
 ## What it does
 
 - Adds a user to an Active Directory group with a time to live (TTL), using `Add-ADGroupMember -MemberTimeToLive`.
