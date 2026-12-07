@@ -25,6 +25,7 @@ Add-ADGroupMember -Identity "TTLGroup" -Members "Michael.Seidl" -MemberTimeToLiv
 
 ## Requirements
 
+- au2mator 5.0.8 or later for the au2mator Hook (default, `$a2m_useau2matorHook = $true`). With older versions set `$a2m_useau2matorHook = $false`; the script then reads the request data from the au2mator database.
 - Forest functional level **Windows Server 2016 or higher**.
 - The **Privileged Access Management** optional feature enabled once for the forest. Be careful: once enabled, it cannot be disabled again, so test it in a lab first. See [Prerequisites and Test.ps1](./Prerequisites%20and%20Test.ps1).
 - The `ActiveDirectory` PowerShell module.
@@ -62,6 +63,11 @@ Add-ADGroupMember -Identity "TTLGroup" -Members "Michael.Seidl" -MemberTimeToLiv
 - Temporary admin or project access for external consultants.
 - Just-in-Time access to privileged groups for on-premises Active Directory.
 - Time-limited access to file shares, applications, or test environments.
+
+## Version history
+
+- v 2.0 Migrated to Code Template V 2.0 (au2mator Hook, `a2m_` variables, KeyVault/Stored/Other authentication, multi-language mails), 07.12.2026
+- v 2.1 Bugfixes, 07.12.2026
 
 ## FAQ
 
